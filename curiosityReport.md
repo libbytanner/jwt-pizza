@@ -130,4 +130,4 @@ After adding these tests, we have increased our confidence in the test, we know 
 
 ## Conclusion
 
-Having confidence in your tests along with high code coverage can greatly increase your confidence in your code. Mutation testing may not be as beneficial to an experienced engineer who knows what edge cases to think of when writing tests, a tool like Stryker can be very helpful to newer developers (and it can still be beneficial to the experienced). It can help improve your test-writing skills, as well as find issues in existing tests. 
+Having confidence in your tests along with high code coverage can greatly increase your confidence in your code. Mutation testing may not be as beneficial to an experienced engineer who knows what edge cases to think of when writing tests, but a tool like Stryker can be very helpful to newer developers (and it can still be beneficial to the experienced). It can help improve your test-writing skills, as well as find issues in existing tests. 
