@@ -59,7 +59,7 @@ This incident affected {XX} customers (X% OF {SYSTEM OR SERVICE} USERS), who exp
 
 ## Timeline
 
-> [!NOTE]
+<!-- > [!NOTE] -->
 > Detail the incident timeline. We recommend using UTC to standardize for timezones.
 > Include any notable lead-up events, any starts of activity, the first known impact, and escalations. Note any decisions or changed made, and when the incident ended, along with any post-impact events of note.
 
@@ -95,7 +95,7 @@ This incident affected {XX} customers (X% OF {SYSTEM OR SERVICE} USERS), who exp
 
 ## Response
 
-> [!NOTE]
+<!-- > [!NOTE] -->
 > Who responded to the incident? When did they respond, and what did they do? Note any delays or obstacles to responding.
 
 After receiving an email at 10:22 AM, Libby examined logs that displayed unsuccessful pizza purchases. She found a log for the failed orders, which contained a link to end the chaos. She pasted the link into her browser, ending the chaos, and restoring the pizza factories normal calm state. 
@@ -123,9 +123,11 @@ A bug in connection pool handling led to leaked connections under failure condit
 
 ## Resolution
 
-> [!NOTE]
+<!-- > [!NOTE] -->
 > Describe how the service was restored and the incident was deemed over. Detail how the service was successfully restored and you knew how what steps you needed to take to recovery.
 > Depending on the scenario, consider these questions: How could you improve time to mitigation? How could you have cut that time by half?
+
+By following the link to end chaos, the pizza factory returned to a calm state. After following the link, calls to the service factory begun coming back successful. I knew to take this step by examining the response body from my logs. 
 
 <!-- ```md
 **EXAMPLE**:
